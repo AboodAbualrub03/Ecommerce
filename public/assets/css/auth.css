@@ -1,0 +1,96 @@
+     body {
+            margin: 0;
+            min-height: 100vh;
+            background: #111111;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Figtree', sans-serif;
+        }
+
+        .auth-container {
+            display: flex;
+            width: 900px;
+            min-height: 500px;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 25px 60px rgba(0,0,0,0.4);
+        }
+
+        .auth-left {
+            flex: 1;
+            background: linear-gradient(135deg, #e63946, #c1121f);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 50px 40px;
+            color: white;
+        }
+
+        .auth-left h1 {
+            font-size: 2.2rem;
+            font-weight: 700;
+            line-height: 1.3;
+            margin-bottom: 15px;
+        }
+
+        .auth-left p {
+            font-size: 0.95rem;
+            opacity: 0.85;
+        }
+
+        .auth-right {
+            flex: 1;
+            background: #1e1e1e;
+            padding: 50px 40px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .auth-right h2 {
+            color: white;
+            font-weight: 700;
+            margin-bottom: 25px;
+            text-align: center;
+        }
+
+        .form-control {
+            background: rgba(255,255,255,0.1) !important;
+            border: 1px solid rgba(255,255,255,0.2) !important;
+            color: white !important;
+            border-radius: 10px;
+            padding: 12px 15px;
+        }
+
+        .form-control::placeholder { color: rgba(255,255,255,0.5) !important; }
+        .form-control:focus { box-shadow: 0 0 0 3px rgba(230,57,70,0.3) !important; }
+
+        .form-label { color: rgba(255,255,255,0.8); font-size: 0.9rem; }
+
+        .btn-auth {
+            background: #e63946;
+            border: none;
+            color: white;
+            padding: 12px;
+            border-radius: 10px;
+            font-weight: 600;
+            font-size: 1rem;
+            width: 100%;
+            transition: 0.3s;
+        }
+
+        .btn-auth:hover { background: #c1121f; color: white; }
+
+        .auth-link { color: rgba(255,255,255,0.6); font-size: 0.85rem; text-align: center; margin-top: 15px; }
+        .auth-link a { color: white; font-weight: 600; text-decoration: none; }
+        .auth-link a:hover { text-decoration: underline; }
+
+        .forgot-link { color: rgba(255,255,255,0.6); font-size: 0.82rem; text-decoration: none; }
+        .forgot-link:hover { color: white; }
+
+        @media (max-width: 768px) {
+            .auth-container { flex-direction: column; width: 95%; }
+            .auth-left { padding: 30px 25px; }
+            .auth-right { padding: 30px 25px; }
+        }
